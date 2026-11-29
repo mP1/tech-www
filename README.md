@@ -451,6 +451,8 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 - [Andros Fenollosa](https://en.andros.dev/blog/)
 - [Ahmad Shadeed](https://buttondown.com/ishadeed/archive/) Hello, this is Ahmad Shadeed. I work at the intersection of design and code. I usually publish CSS articles on ishadeed.com, defensivecss.dev, and rtlstyling.com.
 - [Base31](https://www.base31.org/blog) Notes on the interesting internet. Guides, field notes, and practical ideas for finding, building, and sharing better corners of the web. New articles cover independent websites, useful tools, static publishing, and the people making the web more personal.
+- [BUI](https://bui.preetham.top/) Welcome to BUI
+  BUI is a native UI toolkit that grew out of Blender's interface code. Use it for Blender's widgets, for plain HTML and CSS, or for both. Here's what it is, who it's for, and where to start.
 - [Chrome for developers](https://developer.chrome.com/blog) Our latest news, updates, and stories for developers
 - [CSS-Tricks](https://css-tricks.com/category/articles/)
 - [gameuidatabase](https://www.gameuidatabase.com/) Browse 2,006 Games, 80,066 Screens and 2,572 Videos
