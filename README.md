@@ -347,6 +347,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 # Products
 
 - [Aha](https://www.aha.io/engineering)
+- [Confluent Developer Blog](https://developer.confluent.io/blog/)
 - [itextpdf](https://itextpdf.com/blog)
 - [Stripe](https://stripe.dev/blog)
 - [unleash](https://www.getunleash.io/blog) The AI kill switch that you control end to end.
