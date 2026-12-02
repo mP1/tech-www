@@ -244,6 +244,10 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 
 - [elm](https://elm-lang.org/)
 
+# Fonts
+
+- [OpenMono](https://openmono.com/) OpenMono is the open source mono font, 100% free for anyone. It's for everyone who sets type in mono, from the terminal and the editor to apps, the web and graphics.
+
 # Futhark lang
 
 - [Futhark developer blog](https://futhark-lang.org/blog.html) The Futhark Programming Language
