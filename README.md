@@ -216,6 +216,8 @@ Not exclusively Apple/IOS/IPad but these have a focus.
   Honest guides and comparisons on moving from Airtable to PostgreSQL: when it makes sense, how to do it without losing data, and how to choose where to land.
 - [Azure SQL](https://devblogs.microsoft.com/azure-sql/)
 - [DuckDB](https://duckdb.org/news/)
+- [kuzu](https://kuzudb.github.io/) Embedded, scalable, blazing fast graph database
+  The easiest way to manage knowledge graphs and vectors.
 - [MOTHERDUCK BLOG](https://motherduck.com/blog/) DuckDB, MotherDuck, Data Engineering and Data Analytics
 - [ParadeDB](https://www.paradedb.com/blog) Latest Posts
   Stay up to date with the latest news and updates from ParadeDB.
