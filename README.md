@@ -69,6 +69,7 @@ Blogs, news, mostly about technology mostly computing
 - [kmcd.dev](https://kmcd.dev/posts/)
 - [Lawrence Kesteloot](https://www.teamten.com/lawrence/)
 - [L](https://tia.mat.br/posts/)
+- [lcamtuf’s thing](https://blog.coredump.cx/archive)
 - [Leon Becker's Blog ](https://blog.leonbecker.de/) Leon Becker's Blog 
   Notes on manageable but capable software.
 - [Lucy's Save Room](https://lucypero.com/blog/)
