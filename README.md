@@ -471,6 +471,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 - [Chrome for developers](https://developer.chrome.com/blog) Our latest news, updates, and stories for developers
 - [CSS-Tricks](https://css-tricks.com/category/articles/)
 - [CSVTool](https://www.csvtool.io/)
+- [dan abramov](https://overreacted.io/)
 - [gameuidatabase](https://www.gameuidatabase.com/) Browse 2,006 Games, 80,066 Screens and 2,572 Videos
   The Ultimate reference tool for UI, UX and Game Designers.
 - [Guillermo Rauch](https://rauchg.com/)
