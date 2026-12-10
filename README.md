@@ -360,6 +360,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 
 # NodeJS
 
+- [Kitson Kelly](https://kitsonkelly.com/) My latest ramblings, about the things that interest me.
 - [NodeJS](https://nodejs.org/en/blog)
 
 # Playdate
