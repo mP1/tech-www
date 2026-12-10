@@ -311,6 +311,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 - [javaspecialists](https://www.javaspecialists.eu/) Helping Make Better Java and Making Java Better...
   From expert level specialists articles, to in-house courses to consulting - if it's at the bleeding edge of Java - you're in the right place.
 - [Jooq](https://blog.jooq.org/category/java/) Java, SQL and jOOQ
+- [mccue](https://mccue.dev/)
 - [Micronaut Blog](https://micronaut.io/blog/)
 - [Neil Madden](https://neilmadden.blog/)
 - [nicolai parlog](https://nipafx.dev/) You. Me. Java.
