@@ -425,6 +425,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 # Security
 - [0patch blog](https://0patch.com/blog/)
 - [Aikido](https://www.aikido.dev/blog)
+- [Aphyr](https://aphyr.com/posts) Kyle Kingsbury, a.k.a "Aphyr", is a computer safety researcher working as an independent consultant. He's the author of the Riemann monitoring system, the Clojure from the Ground Up introduction to programming, and the Jepsen series on distributed systems correctness. He grills databases in the American Midwest.
 - [bartosz's blog](https://blog.ikaes.de/) welcome to my blog
   here i write about things which i find interesting
   - rootme
