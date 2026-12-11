@@ -381,6 +381,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 - [Stripe](https://stripe.dev/blog)
 - [unleash](https://www.getunleash.io/blog) The AI kill switch that you control end to end.
   Unleash is the FeatureOps platform enterprises use to control how software behaves in production. Release, experiment, and kill anything AI ships, in real time and without redeploys. Run it in our cloud or self-host it on your infrastructure. Built on the world’s largest open-source feature flag project.
+- [UploadCare](https://uploadcare.com/blog/) The Uploadcare blog is where our team shares practical guides, tutorials and tips on file uploads, image and video delivery, optimization and web performance. You’ll find hands-on, code-first walkthroughs and best practices to help you handle media faster and ship better-performing websites and apps.
 - [XPipe](https://xpipe.io/blog) Your entire server infrastructure at your fingertips
   Manage all your servers from your local desktop. No remote setup required.
 
