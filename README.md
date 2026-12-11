@@ -167,6 +167,7 @@ Blogs, news, mostly about technology mostly computing
   He is a co-creator of the Django Web Framework, and has been blogging about web development and programming since 2002 at simonwillison.net
 - [THINKING MACHINES](https://thinkingmachines.ai/blog/)
 - [thinkrail](https://thinkrail.ai/blog/) Updates, tutorials, and insights from the ThinkRail team.
+- [Tianyang Liu](https://leoii22.com/)
 - [UTN Data Systems](https://utndatasystems.github.io/blog/) The Data Systems Lab explores applications of AI to build next-gen data systems that are efficient and easy to use.
 - [v7labs](https://www.v7labs.com/blog) V7 Blog: Expert Articles on AI
 
