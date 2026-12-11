@@ -54,6 +54,7 @@ Blogs, news, mostly about technology mostly computing
 - [github blog](https://github.blog/)
 - [Gregory's Blog](https://www.gregoryalexander.com/blog/)
 - [Halide Compression](https://halide.cx/blog/) Research notes, encoder deep dives, and interviews from the world of image and video compression.
+- [Hyperknot Blog](https://hyperknot.com/blog/) Development, software and the web.
 - [Iain Cambridge](https://iain.rocks/) This is the personal site of Iain Cambridge, a software developer based in Berlin. Who in his spare time works on the Open Source project Parthenon and the Source Available billing project BillaBear.
 - [James Hague](https://prog21.dadgum.com/)
 - [Jardo](https://jardo.dev/blog) Hey, I'm Jared, but you can call me Jardo. I’m an experienced software developer, consultant, open-source maintainer, surfer, and metal head. I work with organizations all over the world to help them learn from the past and make the most of their technology.
