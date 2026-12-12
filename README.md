@@ -9,6 +9,7 @@ Blogs, news, mostly about technology mostly computing
 - [Ajay Chavda.](https://ajaychavda.com/blog/)
 - [Alan Grow](https://alangrow.com/) I'm Alan Grow, a software developer and startup founder. With my co-founder Pliny, I run Endcrawl, the design software many films & TV shows use to make end credits.
   In a past life I co-founded iLuminate, a finalist on America's Got Talent Season 6. I've also written code for Microsoft, Bloomberg, Siemens, ROLI, Betaworks company Blend.io, and various startups.
+- [Algorithmic Assertions](https://algassert.com/)
 - [Anton](https://antonz.org) Hi, I'm Anton. I work on open source and write interactive technical guides.
 - [Aras Pranckevičius](https://aras-p.info/blog/) Hi! I am Aras Pranckevičius. I can read and write computer code.
 - [Aresluna](https://aresluna.org/) Aresluna Marcin Wichary Designer/Writer/Typographer
