@@ -362,6 +362,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 
 - [Microsoft 365 Insider Blog](https://techcommunity.microsoft.com/category/microsoft365/blog/microsoft365insiderblog) Welcome to the Microsoft 365 Insider blog! Get updates and insights about Microsoft 365 features as they release to preview channels on Windows, the web, Mac, iOS, and Android.
 - [Microsoft Developer Blogs](https://devblogs.microsoft.com/) Get the latest information, insights, and news from Microsoft.
+- [Microsoft Tech Community Blogs](https://techcommunity.microsoft.com/Blogs)
 
 # Networking
 
