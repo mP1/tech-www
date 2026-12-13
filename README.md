@@ -412,6 +412,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 
 # Ruby
 
+- [André.Arko.net](https://andre.arko.net/) You might know me from Bundler, RubyGems, or The Ruby Way, or you may have seen me speak.
 - [Carlos Daniel Pohlod](https://www.carlospohlod.com/blog) Deep dives on the Ruby runtime, Rails internals and PostgreSQL.
 - [FastRuby.io](https://www.fastruby.io/blog)
 - [Paagman.dev](https://paagman.dev/)
