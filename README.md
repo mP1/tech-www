@@ -81,6 +81,7 @@ Blogs, news, mostly about technology mostly computing
 - [Martin Uecker](https://uecker.codeberg.page/blog.html)
 - [MaskRay](https://maskray.me/blog/archives)
 - [Maury Cyz](https://maurycyz.com/archive/)
+- [Matthew Brown](https://matthewbrown.io/)
 - [Max Bernstein](https://bernsteinbear.com/blog/)
 - [ModuloValue](https://modulovalue.com/blog/)
 - [movq.de](https://movq.de/blog/)
