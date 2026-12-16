@@ -452,6 +452,8 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 - [CLoudflare Zero Wire](https://radar.cloudflare.com/zero-wire) Understand the latest security threats.
 - [Datadog](https://www.datadoghq.com/blog/) The Monitor
 - [Elttam](https://www.elttam.com/resources) Research, experimentation, and continuous improvement are fundamental to how we operate at elttam. Our consultants spend a significant amount of time exploring new technologies, building tooling, analysing vulnerabilities, and turning interesting problems encountered in the field into deeper technical investigations.
+- [flawharbor](https://flawharbor.com/blog/) Notes from the harbor
+  Research and notes from Flawharbor: what we find in public vulnerability data, exploit code and the work of closing findings.
 - [Garrett Stimpson](https://garrettstimpson.ca/topics/)
 - [gynvael.coldwind](https://gynvael.coldwind.pl/?blog=1&lang=en)
 - [Jesse Edwin Gordon Li-Yates - justafewbugz](https://www.justafewbugs.xyz/)
