@@ -461,6 +461,7 @@ Not exclusively Apple/IOS/IPad but these have a focus.
   Research and notes from Flawharbor: what we find in public vulnerability data, exploit code and the work of closing findings.
 - [Garrett Stimpson](https://garrettstimpson.ca/topics/)
 - [gynvael.coldwind](https://gynvael.coldwind.pl/?blog=1&lang=en)
+- [The Harper Blog](https://writewithharper.com/blog) News and musings from the people creating Harper
 - [Jesse Edwin Gordon Li-Yates - justafewbugz](https://www.justafewbugs.xyz/)
 - [PortSwigger Research - Pushing the boundaries of web security](https://portswigger.net/research)
 - [Seth Larson](https://sethmlarson.dev/) Hey there! My name is Seth Larson, and I am the Security Developer-in-Residence at the Python Software Foundation working to improve the security posture of the Python ecosystem. I enjoy blogging about software, security, and retro video-games. I maintain a few open source projects including urllib3 and truststore.
