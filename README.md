@@ -177,6 +177,9 @@ Blogs, news, mostly about technology mostly computing
 - [Tianyang Liu](https://leoii22.com/)
 - [UTN Data Systems](https://utndatasystems.github.io/blog/) The Data Systems Lab explores applications of AI to build next-gen data systems that are efficient and easy to use.
 - [v7labs](https://www.v7labs.com/blog) V7 Blog: Expert Articles on AI
+- [verne](https://verne.sh/) Going deep
+  on local AI.
+  Simulated worlds, 3D rendering and local models on a custom 8× RTX PRO 6000 rack. Everything worth keeping gets posted here with code.
 
 # Apple blogs
 Not exclusively Apple/IOS/IPad but these have a focus.
