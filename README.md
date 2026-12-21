@@ -386,6 +386,9 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 # Products
 
 - [Aha](https://www.aha.io/engineering)
+- [Asfaload](https://asfaload.com/blog/) Asfaload: Authenticated digital distribution
+  Let users authenticate your Github Releases (and more)
+  The days of deploying an infrastructure using only Linux distributions’ packages are long gone. Software is now downloaded from Github releases, used to build docker images, piping a shell script to a shell. All this often happens without any authentication of any form, creating security risks. Asfaload fixes these risks.
 - [Confluent Developer Blog](https://developer.confluent.io/blog/)
 - [itextpdf](https://itextpdf.com/blog)
 - [mattermail](https://mattermail.app/blog)
