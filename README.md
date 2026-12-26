@@ -17,6 +17,7 @@ Blogs, news, mostly about technology mostly computing
 - [Artem Golubin](https://rushter.com/blog/)
 - [Arun Venkatesan](https://arun.is/blog/) Design Engineer working on something new in the SF Bay Area. Recently, I redesigned and redeveloped the dashboard and design system at Miter. I previously co-founded Carrot Fertility.
 - [Big o' Mess Wires](https://www.bigmessowires.com/)
+- [Brandon Kammerdiener](https://kammerdienerb.github.io/blog.html)
 - [buttondown](https://buttondown.com/blog) Buttondown's engineers, writers, and biggest fans write about the whole thing: engineering challenges, useful tips and tricks, new features, and more.
 - [Chris Lewis](https://blog.chrislewis.au/)
 - [Conao3 Notes](https://s.conao3.com/)
