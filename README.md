@@ -428,6 +428,10 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 
 - [André.Arko.net](https://andre.arko.net/) You might know me from Bundler, RubyGems, or The Ruby Way, or you may have seen me speak.
 - [Carlos Daniel Pohlod](https://www.carlospohlod.com/blog) Deep dives on the Ruby runtime, Rails internals and PostgreSQL.
+- [Kevin Saison](https://kevinsaison.wordpress.com/) I build software in public, mostly in Ruby, and I write about it here.
+  This blog is a set of notes from the work as it happens: what I ship, what breaks, what I decide and why. I publish the useful parts and the embarrassing ones, because both teach something. You won’t find polished success stories here, only the process.
+  My main project right now is Fuchikoma, an open source Ruby framework released under the MIT licence. It is at the very beginning: start here for where it stands and how to follow it.
+  Writing decisions down before the code exists keeps me honest. Anyone can read the reasoning, challenge it, and propose something better. Open source works best when the thinking is as visible as the code.
 - [FastRuby.io](https://www.fastruby.io/blog)
 - [Paagman.dev](https://paagman.dev/)
 - [random internet person rambling](https://tech.dirkjonker.nl/) Welcome to my page where I ramble along with my opinions on building software.
