@@ -94,6 +94,7 @@ Blogs, news, mostly about technology mostly computing
 - [null program Chris Wellons](https://nullprogram.com/)
 - [ongoing by Tim Bray](https://www.tbray.org/ongoing/)
 - [OpenStreetMap blog](https://blog.openstreetmap.org/)
+- [Pablo Murad](https://pablomurad.com/)
 - [Padoka.org](https://www.padoka.org/)
 - [pan](https://napcakes.nekoweb.org/posts/)
 - [Paul Cochrane](https://peateasea.de/) Hi! I’m Paul Cochrane, an experienced, versatile software developer. For more information about my experience check out my LinkedIn and GitHub profiles.
