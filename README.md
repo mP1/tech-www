@@ -47,6 +47,7 @@ Blogs, news, mostly about technology mostly computing
   Maintainer of Pwndbg – a plugin for GDB and LLDB for low level debugging, security research, reverse engineering and exploit development (Sponsor us!)
   I am a reviewer of Paged Out!, a free magazine about programming, security, hacking, computers, electronics, demoscene and other similar topics.
   I am a reviewer of Programista, a Polish programming magazine.
+- [dreamstation systems](https://dreamstation.systems/personal/blog.html)
 - [Elias Ebner](https://eliasebner.com/blog/) I'm a software developer and freelancer, mainly focused on web development, but for fun I also love exploring other areas of software. I love low-level languages like C and I am a big fan of Rust, even though I unfortunately don't get the chance to use it much. :
 - [ENOSUCHBLOG](https://blog.yossarian.net/archive)
 - [Farid Zakaria](https://fzakaria.com/)
