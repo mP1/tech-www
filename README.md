@@ -284,6 +284,10 @@ Not exclusively Apple/IOS/IPad but these have a focus.
 
 - [Futhark developer blog](https://futhark-lang.org/blog.html) The Futhark Programming Language
 
+# Gameboy
+
+- [mGBA](https://mgba.io/)
+
 # Games
 
 - [Alan Zucconi](https://www.alanzucconi.com) Game Development, Shader Coding & Artificial Intelligence
